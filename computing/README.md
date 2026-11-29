@@ -60,6 +60,7 @@
 * [Cochleagram](https://en.wiktionary.org/wiki/cochleagram)
 * [Cognitive computer](https://en.wikipedia.org/wiki/Cognitive_computer)
 * [Computational auditory scene analysis](https://en.wikipedia.org/wiki/Computational_auditory_scene_analysis) (CASA)
+* [Computational fluid dynamics](https://en.wikipedia.org/wiki/Computational_fluid_dynamics) (CFD)
 * [Deadlock](https://en.wikipedia.org/wiki/Deadlock)
 * [Echo state network](https://en.wikipedia.org/wiki/Echo_state_network) (ESN)
 * [Electro-optic modulator](https://en.wikipedia.org/wiki/Electro-optic_modulator) (EOM)
