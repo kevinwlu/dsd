@@ -48,6 +48,9 @@
 * [Wafer](https://en.wikipedia.org/wiki/Wafer_(electronics))
   * [Wafer backgrinding](https://en.wikipedia.org/wiki/Wafer_backgrinding) (WBG)
   * [Thin film](https://en.wikipedia.org/wiki/Thin_film)
+  * [Trimethylaluminium](https://en.wikipedia.org/wiki/Trimethylaluminium) (TMA)
+  * [Chemical vapor deposition](https://en.wikipedia.org/wiki/Chemical_vapor_deposition)
+  * [Atomic layer deposition](https://en.wikipedia.org/wiki/Atomic_layer_deposition)
 * [Die](https://en.wikipedia.org/wiki/Die_(integrated_circuit))
   * [Die shrink](https://en.wikipedia.org/wiki/Die_shrink) provides more chips onto each wafer, resulting in lowered manufacturing costs per chip
 * [Epitaxial wafer](https://en.wikipedia.org/wiki/Epitaxial_wafer)
