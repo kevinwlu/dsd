@@ -1,5 +1,6 @@
 # Video
 * [Animation](https://en.wikipedia.org/wiki/Animation)
+* [Computer-generated imagery](https://en.wikipedia.org/wiki/Computer-generated_imagery) (CGI)
 * [Rotoscoping](https://en.wikipedia.org/wiki/Rotoscoping)
 ---
 * [Timeline of video formats](https://en.wikipedia.org/wiki/Timeline_of_video_formats)
