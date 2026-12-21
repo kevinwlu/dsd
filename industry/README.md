@@ -104,6 +104,7 @@
   * [Compact Universal Photonic Engine](https://ieeexplore.ieee.org/document/9501846) (COUPE)
 * [Photonic integrated circuit](https://en.wikipedia.org/wiki/Photonic_integrated_circuit) (PIC)
 * [Silicon photonics](https://en.wikipedia.org/wiki/Silicon_photonics) (SiPh)
+  * [Lan Yang](https://engineering.washu.edu/faculty/Lan-Yang.html)
   * [Lukas Chrostowski](https://ece.ubc.ca/lukas-chrostowski/)
     * [Google Scholar](https://scholar.google.com/citations?user=OEHZLXgAAAAJ&hl=en) 
   * [Michal Lipson](https://en.wikipedia.org/wiki/Michal_Lipson)
@@ -120,7 +121,9 @@
   * [Optical time-domain reflectometer](https://en.wikipedia.org/wiki/Optical_time-domain_reflectometer) (OTDR)
   * [Lock-in amplifier](https://liquidinstruments.com/lock-in-amplifier/)
 * [Integrated quantum photonics](https://en.wikipedia.org/wiki/Integrated_quantum_photonics)
-* [Quantum logic gate](https://en.wikipedia.org/wiki/Quantum_logic_gate)
+  * [Quantum logic gate](https://en.wikipedia.org/wiki/Quantum_logic_gate)
+  * [PsiQuantum](https://en.wikipedia.org/wiki/PsiQuantum) founded in 2016
+  * [Sygaldry](https://sygaldry.com/) 
 * [Plasmon](https://en.wikipedia.org/wiki/Plasmon)
 * [Surface_plasmon_resonance](https://en.wikipedia.org/wiki/Surface_plasmon_resonance) (SPR)
 * [Superatom](https://en.wikipedia.org/wiki/Superatom)
