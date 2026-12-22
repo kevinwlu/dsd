@@ -38,6 +38,7 @@
 * [Convolution theorem](https://en.wikipedia.org/wiki/Convolution_theorem)
 * [Cauchy's integral theorem](https://en.wikipedia.org/wiki/Cauchy%27s_integral_theorem)
   * [Augustin-Louis Cauchy](https://en.wikipedia.org/wiki/Augustin-Louis_Cauchy) 1789&mdash;1857
+* [Discrete Fourier transform](https://en.wikipedia.org/wiki/Discrete_Fourier_transform) (DFT)
 * [Fourier transform](https://en.wikipedia.org/wiki/Fourier_transform)
 * [Fast Fourier transform](https://en.wikipedia.org/wiki/Fast_Fourier_transform) (FFT)
   * [Joseph Fourier](https://en.wikipedia.org/wiki/Joseph_Fourier) 1768&mdash;1830
@@ -52,6 +53,7 @@
   * [Thomas W. Parks](https://en.wikipedia.org/wiki/Thomas_W._Parks) 1939&mdash;2020
   * [James H. McClellan](https://en.wikipedia.org/wiki/James_H._McClellan)
 * [Residue theorem](https://en.wikipedia.org/wiki/Residue_theorem)
+* [Short-time Fourier transform](https://en.wikipedia.org/wiki/Short-time_Fourier_transform) (STFT)
 * [Taylor series](https://en.wikipedia.org/wiki/Taylor_series)
   * [Taylor's theorem](https://en.wikipedia.org/wiki/Taylor%27s_theorem)
   * [Brook Taylor](https://en.wikipedia.org/wiki/Brook_Taylor) 1685&mdash;1731
